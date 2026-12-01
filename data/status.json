@@ -2,10 +2,10 @@
  "last_api_refresh": "2026-12-01",
  "last_api_attempted": 64,
  "last_api_failed": 1,
- "last_link_check": "2026-11-24",
- "last_link_checked": 27,
- "last_link_alive": 22,
- "last_link_removed": 1,
+ "last_link_check": "2026-12-01",
+ "last_link_checked": 26,
+ "last_link_alive": 20,
+ "last_link_removed": 2,
  "last_link_blocked": 4,
  "last_link_errors": 0
 }
