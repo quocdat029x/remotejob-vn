@@ -22116,7 +22116,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "cloudx:3b83acdd3e30",
@@ -22136,7 +22136,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "colonist:a8300c34-6aaf-415c-a247-5e0ce8556c5f",
@@ -26992,7 +26992,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "dwarves:970bb28ded09",
@@ -27011,7 +27011,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "dwarves:8fc12a443897",
@@ -27030,7 +27030,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "dwarves:67c2ebee80d9",
@@ -27049,7 +27049,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "dwarves:6e5306017159",
@@ -27068,7 +27068,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "dwarves:576794b2c47b",
@@ -27087,7 +27087,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "dwarves:ce64de444a3d",
@@ -27106,7 +27106,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "edb:8204616003",
@@ -47471,7 +47471,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "ikonnect:05c9eed01c5d",
@@ -47490,7 +47490,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "ikonnect:22e5cb039aa4",
@@ -47510,7 +47510,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "improvado:4c6b200e3c5f",
@@ -47530,7 +47530,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "improvado:2384b848ee33",
@@ -47569,7 +47569,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "improvado:33c55133183d",
@@ -47588,7 +47588,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "improvado:7a7897f75527",
@@ -47608,7 +47608,7 @@
   "date_posted": null,
   "status": "open",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-29"
  },
  {
   "key": "improvado:f1e9d0ef540c",
@@ -47625,9 +47625,10 @@
   "remote": "unknown",
   "description": null,
   "date_posted": null,
-  "status": "open",
+  "status": "removed",
   "first_seen": "2026-10-28",
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-22",
+  "removed_on": "2026-12-29"
  },
  {
   "key": "knorex:4C4DCB8C86",
